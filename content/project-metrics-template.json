@@ -1,0 +1,42 @@
+﻿{
+  "slug": "nuevo-proyecto",
+  "title": "Nombre del proyecto",
+  "type": "web",
+  "summary": "Resumen corto del proyecto.",
+  "objective": "Objetivo principal del testing.",
+  "scope": [
+    "Modulo o endpoint 1",
+    "Modulo o endpoint 2"
+  ],
+  "strategy": [
+    "Paso de estrategia 1",
+    "Paso de estrategia 2"
+  ],
+  "keyFindings": [
+    "Hallazgo 1",
+    "Hallazgo 2"
+  ],
+  "whatItShows": "Que demuestra este caso sobre tu perfil.",
+  "tools": ["Tool 1", "Tool 2"],
+  "metrics": {
+    "testCasesTotal": 0,
+    "testCasesPassed": 0,
+    "testCasesFailed": 0,
+    "bugsTotal": 0,
+    "bugsBySeverity": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "modulesCovered": 0,
+    "endpointsTested": 0,
+    "evidenceCount": 0
+  },
+  "deliverables": [
+    {
+      "label": "Documento",
+      "href": "#"
+    }
+  ]
+}
