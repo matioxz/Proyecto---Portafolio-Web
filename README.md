@@ -1,79 +1,94 @@
 ﻿# Portfolio QA - Matias Almeida
 
-Portfolio bilingue (ES/EN) construido con Next.js + TypeScript + Tailwind + Framer Motion.
+Portfolio profesional de QA Engineer (Semi Senior) con enfoque visual premium, bilingue (ES/EN) y arquitectura simple basada en JSON.
 
-## Stack
+El objetivo del sitio es mostrar experiencia real en testing funcional y no funcional, casos de estudio con metricas claras y una experiencia moderna orientada a recruiters.
+
+## Demo
+- Repositorio: `https://github.com/matioxz/Proyecto---Portafolio-Web`
+- LinkedIn: `https://www.linkedin.com/in/matias-almeida-ab30b71a7/`
+
+## Tech Stack
 - Next.js 15
 - TypeScript
 - Tailwind CSS
 - Framer Motion
 
-## Instalacion
-1. Abre terminal en `C:\Users\matic\portfolio-web`
-2. Instala dependencias:
+## Caracteristicas principales
+- UI oscura, moderna y premium.
+- Hero de alto impacto con jerarquia tipografica fuerte.
+- Seccion de proyectos tipo showcase (no dashboard clasico).
+- Skills con animaciones suaves e interaccion visual.
+- Seccion AI in QA para mostrar uso estrategico de IA.
+- Contacto rapido con links directos (LinkedIn, GitHub, Gmail, WhatsApp).
+- Contenido en espanol e ingles.
 
+## Arquitectura de contenido (simple y escalable)
+No hay backend ni CMS. Todo se mantiene en archivos de contenido:
+
+- `content/es.ts`: textos y proyectos en espanol.
+- `content/en.ts`: textos y proyectos en ingles.
+- `content/index.ts`: links globales (LinkedIn, GitHub, email, WhatsApp, CV).
+- `content/project-metrics-template.json`: plantilla para crear nuevos proyectos.
+
+Agregar o editar un proyecto es directo: actualizar `caseStudies` en `es.ts` y `en.ts`.
+
+## Estructura del proyecto
+- `app/`: paginas y estilos globales.
+- `components/`: componentes visuales reutilizables.
+- `content/`: textos, links y data de proyectos.
+- `lib/`: utilidades de links y metricas.
+- `public/`: assets estaticos (mockups, imagenes).
+
+## Instalacion
 ```bash
 npm install
 ```
 
 ## Ejecucion local
-
 ```bash
 npm run dev
 ```
+Abrir en: `http://localhost:3000`
 
-Abrir en `http://localhost:3000`.
-
-## Build estatico
-
+## Build de produccion
 ```bash
 npm run build
 ```
 
-El resultado para deploy estatico queda en la carpeta `out/`.
+## Export estatico
+El build exporta version estatica para deploy en la carpeta:
+- `out/`
 
-## Deploy en GitHub Pages
-1. Crea un repositorio y sube el proyecto.
-2. Ejecuta `npm run build`.
-3. Publica el contenido de `out/` en la rama `gh-pages` (o configura Pages para servir desde esa carpeta).
-4. En GitHub Pages, selecciona la rama/fuente configurada.
-
-Si necesitas `basePath` por nombre de repo, ajusta `next.config.mjs`.
+## Deploy rapido (GitHub Pages)
+1. Ejecutar `npm run build`.
+2. Publicar el contenido de `out/` en `gh-pages` (o configurar Pages segun tu flujo).
+3. Si usas nombre de repo como base path, ajustar `next.config.mjs`.
 
 ## Personalizacion rapida
-- Texto ES: `content/es.ts`
-- Texto EN: `content/en.ts`
-- Links reales (LinkedIn, GitHub, CV, etc): `content/index.ts`
-- Metricas y nuevos proyectos: `content/es.ts` y `content/en.ts` en `caseStudies`
-- Template para nuevos proyectos: `content/project-metrics-template.json`
-- Estilo visual global: `app/globals.css` y `tailwind.config.ts`
+- Cambiar copy del hero/sobre mi: `content/es.ts` y `content/en.ts`
+- Actualizar links de contacto: `content/index.ts`
+- Ajustar estilo global: `app/globals.css`
+- Modificar look and feel de componentes: `components/*`
 
-## Modelo escalable de metricas
-Cada case study usa este esquema:
+## Metricas por proyecto
+Cada case study mantiene metrica QA consistente:
 - `testCasesTotal`
 - `testCasesPassed`
 - `testCasesFailed`
 - `bugsTotal`
 - `bugsBySeverity`
-- `endpointsTested` o `modulesCovered`
+- `modulesCovered` o `endpointsTested`
 - `evidenceCount`
 
-Los totales globales se calculan automaticamente en `lib/metrics.ts`.
+Los calculos agregados se centralizan en `lib/metrics.ts`.
 
-## Placeholders pendientes
-- CV ES/EN
-- LinkedIn
-- GitHub
-- Email
-- WhatsApp
-- Links a documentos/evidencias por case study
+## Proyectos QA vinculados
+- DemoBlaze QA: `https://github.com/matioxz/Demoblaze-QA`
+- PokeAPI QA: `https://github.com/matioxz/POKEAPI-QA`
 
-## Roadmap sugerido (2-3 dias)
-1. Dia 1: completar links reales y ajustar copy final.
-2. Dia 2: cargar evidencias reales y validar metrica por documento.
-3. Dia 3: refinamiento UI/UX mobile + deploy final.
-
-## Notas
-- No se inventa experiencia de automatizacion.
-- Playwright se presenta como aprendizaje en progreso.
-- Feedback profesional se mantiene sin testimonios ficticios.
+## Estado actual
+- Diseno visual premium aplicado.
+- Contacto configurado con apertura en nueva pestana.
+- Email configurado para abrir Gmail compose.
+- Repositorios de casos de estudio enlazados.
