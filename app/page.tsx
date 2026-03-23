@@ -234,6 +234,7 @@ function Hero({
             {cvReady ? (
               <a
                 href={cvHref}
+                download
                 className="inline-flex w-full items-center justify-center rounded-full border border-amber-300/30 px-5 py-3 text-sm font-semibold text-amber-100 transition hover:scale-[1.02] hover:border-amber-300/60 hover:bg-amber-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-bg sm:w-auto sm:px-6"
               >
                 {t.hero.secondaryCta}
@@ -302,6 +303,7 @@ function ContactCard({ label, value, href }: { label: string; value: string; hre
 function ActionLink({ label, href }: { label: string; href: string }) {
   const enabled = isConfiguredLink(href);
   const external = isExternalHref(href);
+  const shouldDownload = isDownloadableFile(href);
 
   if (!enabled) {
     return <span className="cursor-not-allowed rounded-full border border-white/15 px-5 py-2 text-sm font-semibold text-mute">{label}</span>;
@@ -312,6 +314,7 @@ function ActionLink({ label, href }: { label: string; href: string }) {
       href={href}
       target={external ? "_blank" : undefined}
       rel={external ? "noreferrer noopener" : undefined}
+      download={shouldDownload}
       className="rounded-full border border-cyan/45 bg-cyan/10 px-5 py-2 text-sm font-semibold text-text transition hover:scale-[1.02] hover:bg-cyan/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan/70 focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
     >
       {label}
@@ -394,4 +397,8 @@ function getContactDisplayValue(label: string, href: string, fallback: string) {
 
 function isExternalHref(href: string) {
   return /^(https?:\/\/|mailto:|tel:)/i.test(href);
+}
+
+function isDownloadableFile(href: string) {
+  return /\.(pdf|doc|docx)$/i.test(href);
 }

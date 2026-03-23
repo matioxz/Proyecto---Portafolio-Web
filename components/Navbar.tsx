@@ -40,6 +40,7 @@ export function Navbar({ t, language, onLanguageChange, cvHref }: NavbarProps) {
             {isCvReady ? (
               <a
                 href={cvHref}
+                download
                 className="hidden rounded-full border border-cyan/40 bg-cyan/10 px-4 py-2 text-xs font-semibold text-text transition hover:bg-cyan/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan/60 focus-visible:ring-offset-2 focus-visible:ring-offset-bg md:inline-flex"
               >
                 {t.nav.downloadCv}

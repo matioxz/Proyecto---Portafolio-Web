@@ -12,6 +12,6 @@ export const projectLinks = {
   github: "https://github.com/matioxz",
   email: "https://mail.google.com/mail/?view=cm&fs=1&to=maty.culp@gmail.com",
   whatsapp: "https://wa.me/5492216681201",
-  cvEs: "#",
-  cvEn: "#"
+  cvEs: "/curriculum-matias-almeida-tester-qa-ssr.pdf",
+  cvEn: "/curriculum-matias-almeida-tester-qa-ssr.pdf"
 };
